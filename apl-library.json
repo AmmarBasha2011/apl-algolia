@@ -1,0 +1,20 @@
+{
+  "name": "algolia",
+  "package": "algoliasearch",
+  "version": "1.0.0",
+  "title": "مكتبة algolia — بحث ألجوليا للغة APL",
+  "description": "بحث ألجوليا. كلمات عربية للغة APL تلف حزمة algoliasearch.",
+  "entry": "algolia_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "algoliasearch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "algolia"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-algolia"
+}
